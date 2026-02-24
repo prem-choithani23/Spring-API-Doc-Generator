@@ -43,11 +43,4 @@ SpringEndpointDoc centralizes all endpoints into one automatically generated REA
 
 This removes the need for manually maintaining API documentation.
 
----
 
-## 🧠 How It Works
-
-1. Scans the controller directory.
-2. Parses mapping annotations using regex.
-3. Merges parent and child paths.
-4. Extracts server port from:
